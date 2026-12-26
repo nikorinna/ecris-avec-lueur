@@ -6,9 +6,9 @@
 
 A writing trainer for the written part of the TCF Canada French exam. Choose a topic, write, get feedback and see what keeps repeating across your texts. The interface is in French, so you practise in French the whole time.
 
-### [⬇ Download the app](https://github.com/nikorinna/ecris-avec-lueur/releases/latest/download/Ecris_avec_Lueur.html)
+### [⬇ Get the app](Ecris_avec_Lueur.html)
 
-One file. Open it in Chrome. Nothing to install and no account. Free for personal, non-commercial use.
+One file. On the page that opens, select the download icon (**Download raw file**), then open the file in Chrome. Nothing to install and no account. Free for personal, non-commercial use.
 
 [How to use it](#how-to-use-it) · [Case study](docs/CASE_STUDY.md) · [Learning design](docs/PEDAGOGY.md)
 
@@ -37,7 +37,7 @@ The screenshots use fictional texts, dates and scores.
 
 ## How to use it
 
-1. [Download the app](https://github.com/nikorinna/ecris-avec-lueur/releases/latest/download/Ecris_avec_Lueur.html) and open the file in your browser.
+1. [Get the app](Ecris_avec_Lueur.html) and open the downloaded file in your browser.
 2. Choose a task and write.
 3. Select *Terminer et voir le bilan* and follow the three steps to get a correction.
 4. Create a backup often, and always before you update, move or rename the file.
