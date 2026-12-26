@@ -1,6 +1,6 @@
 # Technology
 
-What is in the final app, what was used to make it, and what was explored and left out. Everything here can be traced to a file, a script or a record of the project.
+What is in the app, what was used to make it, and the decisions behind it.
 
 ## 1. In the final app
 
@@ -25,11 +25,11 @@ None of this is needed to use the app, and none of it is distributed here.
 | Tool | What it was used for |
 |---|---|
 | Python | Builds each version from the previous one, and stops if a file is not the expected one |
-| Node.js with Acorn | Found code that nothing used any more |
+| Node.js with Acorn | Helped to keep the code small, by finding parts that were no longer needed |
 | Playwright with Chrome | Opens the app and uses it like a person: writes, clicks, imports, closes and reopens |
 | SHA-256 checksums | Give each version an identity, so a test result always belongs to one file |
 | Git and GitHub | Private development history, and this public edition |
-| Claude (Anthropic) | Programming, automated tests, first drafts of the topics and documentation |
+| Claude (Anthropic) | Programming, automated tests, drafts of the topics and documentation |
 | ChatGPT (OpenAI) | Illustrations, research and independent reviews |
 
 How the work was shared is in [who did what](DEVELOPMENT_PROCESS.md#who-did-what).
@@ -39,11 +39,8 @@ How the work was shared is in [who did what](DEVELOPMENT_PROCESS.md#who-did-what
 | What | Why it was left out |
 |---|---|
 | Direct connection to the OpenAI API | It needed a personal key, depended on models that are retired over time, and repeated what copy and paste already did |
-| Automatic "B1 detector" | It gave 4 out of 4 to a sentence of random connectors about a banana, and 0 out of 4 to a correct sentence |
-| Automatic score for rewritten sentences | A meaningless list of words scored as high as the model answers |
-| Task 3 text builder | It joined the learner's words into incorrect French |
-| Lexical diversity rating | It called a text full of basic verb errors "Excellent" |
-| Automatic limits on saved reports | They deleted old work without asking |
+| Automatic level and sentence scores | Simple rules could not judge good and weak writing reliably |
+| Automatic text builder for Tâche 3 | Learners practise more by building the sentences themselves, and it could not guarantee correct French |
 
 ## Decisions behind the design
 
@@ -53,7 +50,7 @@ How the work was shared is in [who did what](DEVELOPMENT_PROCESS.md#who-did-what
 
 **How are the learner's texts protected?** The app sends them nowhere. Pasted text is cleaned before it is shown. Drafts are saved while you write. An import is written completely or undone, and deleting reports requires typing a word.
 
-**Why remove working features?** A tool that praises nonsense teaches the wrong thing. Each analyser was tried with good, weak and meaningless texts. Those that could not tell them apart were removed.
+**Why no automatic marks for texts?** A learner needs feedback to be reliable. Automatic analysers were tried with good, weak and meaningless texts, and those that could not tell them apart were left out.
 
 ## The correction request is part of the product
 
@@ -61,13 +58,11 @@ It was designed as carefully as the interface:
 
 - It states the task, the word range and the register, and asks for a fixed order: result, instruction, main errors, priorities, corrected version.
 - It has two forms, quick and detailed, because frequent practice and deep review need different answers.
-- Examples with fixed scores were removed, because they could pull the correction towards those numbers.
+- It gives no examples with fixed scores, because they could pull the correction towards those numbers.
 - The app checks the structure of the answer before saving it.
 
 *Guide* and *Analyser* gather every saved report, from oldest to newest, and add the instructions. The request asks ChatGPT to separate timed texts from assisted ones, to say when there is not enough data, not to invent progress and to treat every score as an estimate. Above 45,000 characters, the app downloads the texts as a file and copies the instructions separately.
 
 **Two different charts.** The ones in *Mes Rapports* are drawn by the app from saved estimates. The one in the guide is made by ChatGPT, with its own judgement and its own errors.
 
-## Limits of this page
-
-The first copy on record is from June 2026. The versions between then and July were not kept one by one, so that part of the technical history cannot be rebuilt in detail. For what was tested and what was not, see [Testing](TESTING.md).
+For what was tested and what was not, see [Testing](TESTING.md).

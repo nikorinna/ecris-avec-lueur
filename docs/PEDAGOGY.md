@@ -26,7 +26,7 @@ The author's background is in education. She taught children, teenagers and adul
 | Principle | In the app | Its limit |
 |---|---|---|
 | **Practice spread over time.** Several short sessions, not one long one | Single tasks, drafts and saved reports | The app does not plan sessions or send reminders |
-| **Feedback that leads to action** | Three priorities, short exercises, and an invitation to write again | Nothing checks that the learner applied them |
+| **Feedback that leads to action** | A request for three priorities, short exercises, and an invitation to write again | Nothing checks that the learner applied them |
 | **Finding patterns** | *Guide* and *Analyser* ask for a map of recurring mistakes across all texts | The analysis is ChatGPT's and can be wrong |
 | **Making structures automatic** | The guide asks for reliable verb constructions and phrases to rewrite by hand | Useful only if the learner adapts them. Memorised texts are not the goal |
 | **Preparing for real conditions** | Timed sessions with word limits and the aids hidden | Not an official simulator. Your centre may work differently |

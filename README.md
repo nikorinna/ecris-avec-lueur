@@ -4,17 +4,17 @@
 
 *Une lumière pour chaque mot*
 
-A writing trainer for the written part of the TCF Canada French exam. Choose a topic, write, get feedback and see what keeps repeating across your texts. The interface is in French, so you practise in French the whole time.
+A free writing trainer for people preparing for the written part of the TCF Canada French exam, on their own or alongside their classes. Choose a topic, write, get feedback and see what keeps repeating across your texts. The interface is in French, so you practise in French the whole time.
 
 ### [⬇ Download the app](https://github.com/nikorinna/ecris-avec-lueur/releases/latest/download/Ecris_avec_Lueur.html)
 
-One file. Open it in Chrome. Nothing to install and no account. Free for personal, non-commercial use.
+One file. Open it in Chrome. Nothing to install and no account. Your texts are saved in your browser, and you decide whether to copy them to ChatGPT for a correction.
 
 [How to use it](#how-to-use-it) · [Case study](docs/CASE_STUDY.md) · [Learning design](docs/PEDAGOGY.md)
 
 ## The problem it solves
 
-Knowing the rules of French is not the same as writing clearly while a clock is running. When I prepared for the exam, my practice, my corrections and my progress lived in different places, and the same mistakes kept coming back.
+Knowing the rules of French is not the same as writing clearly while a clock is running. I learned that while preparing for the TCF Canada and sitting the exam. My practice, my corrections and my progress lived in different places, and the same mistakes kept coming back.
 
 Écris avec Lueur brings that work together in one routine: write, understand the correction, choose what to improve and write again.
 
@@ -22,7 +22,7 @@ Knowing the rules of French is not the same as writing clearly while a clock is 
 
 - **Practise with 120 original topics**, 40 for each of the three tasks, or add your own.
 - **Train against the clock.** Do a full 60-minute session, or one task with a stopwatch, with word limits and the aids hidden.
-- **Choose a quick or a detailed correction.** The app prepares the request, you paste it into ChatGPT and bring the answer back.
+- **Choose a quick or a detailed correction.** The app prepares the request. If you want the correction, you copy it to ChatGPT and bring the answer back.
 - **Follow your progress** by task, with charts and all your texts and corrections in one place.
 - **Find patterns.** *Analyser* and *Guide* prepare a request about the mistakes that repeat across your texts.
 - **Stop and come back.** Drafts are saved while you write.
@@ -47,14 +47,15 @@ The screenshots use fictional texts, dates and scores.
 - **Scores are estimates** written by ChatGPT to help you learn. They are not official results, and the app is not an official simulator.
 - **Your texts stay in your browser.** Clearing your browser data deletes them. They go to ChatGPT only if you paste them, and *Guide* and *Analyser* include **all** your saved reports. See [privacy](docs/PRIVACY.md).
 - **Corrections need ChatGPT**, a separate service with its own terms and limits. Writing, saving and reviewing work without it.
-- **Tested by hand in Chrome**, on a computer and an Android tablet, in earlier versions. The final version was checked automatically. See [testing and known limits](docs/TESTING.md).
+- **Tested in Chrome.** The author tried earlier versions by hand, on a computer and an Android tablet. The published version was checked automatically. See [testing and known limits](docs/TESTING.md).
+- **The topics are for practice.** They were developed for this edition with AI assistance and are not official exam questions. See [where they come from](docs/TOPICS.md).
 - **Independent project**, not affiliated with France Éducation international, IRCC or OpenAI.
 
 ## Who made it
 
-Created and designed by **Nicole Venegas**, who has a background in education and works in marketing and communications. Her work covers the concept and product design, the learning design, the creative direction and brand, the manual testing, and the decisions about what to build and what to remove.
+Created and designed by **Nicole Venegas**, who has a background in education and works in marketing and communications. This portfolio project brings those fields together: product and learning design, creative direction, storytelling, testing with a critical eye, and AI-assisted development.
 
-It was developed with the help of AI assistants. [Who did what](docs/DEVELOPMENT_PROCESS.md#who-did-what) is written down.
+The work was shared with AI assistants. See [who did what](docs/DEVELOPMENT_PROCESS.md#who-did-what).
 
 *Lueur*, French for a soft light, is an imaginary moth who keeps you company with her lantern. [Her story](docs/CASE_STUDY.md#meet-lueur) is in the case study.
 
@@ -67,4 +68,4 @@ It was developed with the help of AI assistants. [Who did what](docs/DEVELOPMENT
 
 ## Licence
 
-Free for personal, educational, non-commercial use. You may adapt your own copy for your own study, without sharing the changed version. This is not an open-source project: all other rights are reserved. See [LICENSE](LICENSE).
+Écris avec Lueur is a free contribution to people learning French. Use it for your own study, and share the link with anyone who may find it useful. It is for personal, educational and non-commercial use. The full conditions are in [LICENSE](LICENSE).

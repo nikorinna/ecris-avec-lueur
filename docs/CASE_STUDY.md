@@ -8,7 +8,7 @@
 |---|---|
 | **My role** | Concept, product and learning design, creative direction, manual testing, project management and final decisions |
 | **How it was built** | AI-assisted development, with shared work described in [who did what](DEVELOPMENT_PROCESS.md#who-did-what) |
-| **Result** | A free app in a single file, with 120 original topics |
+| **Result** | A free app in a single file, with a separate bank of 120 practice exercises |
 | **Status** | First public edition, December 2026 |
 
 ## Where my questions come from
@@ -21,7 +21,9 @@ So when I found something difficult in French, I asked what I would have asked a
 
 ## A specific difficulty
 
-Time was the hardest part. The written test has three tasks and lasts 60 minutes. [1] The first times I sat it, I spent too long writing and correcting tasks 1 and 2, and I reached the third with about 15 minutes. Knowing the rule was not enough. I needed to write with some fluency, and find my mistakes, while the clock was running.
+I sat the TCF Canada three times. The written test has three tasks and lasts 60 minutes. [1] In my first two attempts, I spent too long on tasks 1 and 2 and reached the third with about 15 minutes. Knowing the rules was not enough. I needed to practise finding ideas, writing and revising with more ease.
+
+While I prepared, I practised with my teachers, did the homework they gave me, and researched study portals and other resources. Little by little, I learned how the test is organised and what kind of instructions to expect. Sitting the exam showed me what I still needed to strengthen.
 
 There was a second difficulty. I had good teachers and useful corrections, but the corrections were scattered across different chats. I couldn't easily see what I had got wrong a month earlier, or whether I was still doing it.
 
@@ -39,13 +41,21 @@ Before there was an app, there was a routine.
 
 I built a tool to support that routine. What I learned in class fed it, and what I found difficult while using it changed it.
 
+## Two ways to practise
+
+The routine led to two ways of practising. On ordinary days, I wanted to work on one task, stop and come back later. On other days, I wanted a full simulation: three tasks, 60 minutes and no help.
+
+The app keeps both, because building a skill and managing time under pressure are different kinds of practice.
+
+My training in pedagogy and didactics, and my experience as a student, influenced the design decisions. The features themselves took shape in [shared work](DEVELOPMENT_PROCESS.md#who-did-what), from what I needed and from what we learned by testing.
+
 ## From need to decision
 
 | What I needed | What we decided | In the app | What it can't do |
 |---|---|---|---|
 | To practise on ordinary days | One task is enough | Single tasks and drafts to come back to | Drafts stay on one device |
 | To write against the clock | Rehearse the conditions, not only the content | A full session with a 60-minute countdown, or one task with a stopwatch, with word limits and hidden aids | It is not an official simulator |
-| To use a correction, not only read it | Fewer points, in a fixed order | Three priorities after each correction | It can't check that you apply them |
+| To use a correction, not only read it | Fewer points, in a fixed order | The request asks ChatGPT for three priorities | The answer comes from ChatGPT, and the app can't check that you apply them |
 | Feedback that fits the moment | Two depths | Quick or detailed correction | It depends on ChatGPT, which can be wrong |
 | To see what keeps going wrong | Look at many texts together | *Guide* and *Analyser* prepare the request | The analysis happens outside the app |
 | To see change without trusting one score | Compare by task, over time | Progress charts | The scores are estimates |
@@ -54,23 +64,25 @@ I built a tool to support that routine. What I learned in class fed it, and what
 
 ## More is not always better
 
-I always wanted to add one more thing. The harder and more useful work was deciding what to remove.
+I always wanted to add one more thing. The harder and more useful work was deciding what to keep.
 
-| What happened | What changed |
+| What mattered | What we decided |
 |---|---|
-| One tool gave top marks to a sentence of random connectors with a banana in it, and none to a correct sentence. | It was removed, along with others that praised texts that made no sense. |
-| Copying a request to ChatGPT and bringing the answer back was confusing. | One card with three numbered steps. |
-| The app was connected directly to an AI service. | The connection was removed. You see what you share, and you choose. |
+| Feedback a learner can trust | No automatic marks for texts inside the app. The learner asks for a fuller correction and can compare it with a teacher's |
+| Steps that are easy to follow | One card with three numbered steps |
+| Control over personal texts | No direct connection to an AI service. You see what you share, and you choose |
 
-A learner can't always tell when feedback is wrong. That was the reason behind most of what we took out.
+These choices came from several needs: organising my practice, managing my time, seeing what repeated, and what I knew from being a student myself. I also kept in mind that an AI can be wrong, so the app leaves room to compare and decide.
 
-## What testing by hand taught me
+## The exercises
 
-Near the end, 355 automated checks had passed, and then I opened the app on my tablet. The title above a correction was wrong, and the import screen didn't say whose data it was talking about. No test had been written for either. Both were fixed.
+The 120 exercises of the public edition are a separate bank, developed with AI assistance. They follow the structure of the three tasks, and my experience of preparing for them helped to shape them. They are independent practice exercises, not official questions. More in [topics](TOPICS.md).
 
-Later we found something more important: a full session that was interrupted could not be reopened properly. Coming back to your work is one of the reasons the app exists, so the version was reopened to fix it.
+## What testing taught me
 
-I take that lesson to every project. A tool is ready when someone can use it as they would in real life, not when the list of checks is green.
+I tried earlier versions the way I would study: writing on my computer, asking for a correction, moving my work to my tablet and coming back to it later. What I noticed led to clearer titles and import screens.
+
+Automated tests checked that the app did what it should. Using it showed me whether it made sense. I take that lesson to every project: a tool needs both.
 
 ## Meet Lueur
 
@@ -92,9 +104,9 @@ These figures describe different groups of people. They don't measure how many l
 
 ## Where it stands
 
-The public edition passes the automated checks described in [Testing](TESTING.md). I tested earlier versions by hand in Chrome, on a computer and an Android tablet. Other browsers and devices have not been tested, and the [known limits](TESTING.md#known-limits) are written down.
+The published version passed the automated checks described in [Testing](TESTING.md). I tested earlier versions by hand in Chrome, on a computer and an Android tablet. What has not been tested, and the [known limits](TESTING.md#known-limits), are on the same page.
 
-During those months my writing went from B1 to B2. I was also taking classes and practising constantly, so I can't separate what the app contributed. It has been used by one learner: me. There is no evidence yet about results with others.
+I used earlier, private versions for my own study. During those months my writing went from B1 to B2. I was also taking classes and practising constantly, so I can't separate what the app contributed. It has not been tested with other learners, so there is no evidence yet about results with them.
 
 More detail is in [Learning design](PEDAGOGY.md), [Development process](DEVELOPMENT_PROCESS.md) and [Technology](TECHNOLOGY.md).
 
