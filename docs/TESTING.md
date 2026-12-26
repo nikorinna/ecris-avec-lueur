@@ -4,6 +4,10 @@ Results for **V48 RC13.2.2-P** (public edition), 25 December 2026.
 
 SHA-256: `392a6a17488c92a5d7dbfc2980dfdd84fc87335040159bba51e6d34035ed960b`
 
+**In short:** 427 automated checks passed on the final file, none failed and 3 could not be verified. The author tested earlier versions by hand, on a computer and an Android tablet. Several browsers and devices [have not been tested](#not-tested), and there are [known limits](#known-limits).
+
+**The test scripts are not distributed.** They are kept in the private development repository, so this page reports their results but you cannot run them from here. You can check that your copy is the tested file by comparing its checksum with the one above.
+
 ## Which version was tested by whom
 
 | Version | Checksum | What changed | Automated tests (Claude) | Independent review (ChatGPT) | By hand (author) |
@@ -16,7 +20,7 @@ SHA-256: `392a6a17488c92a5d7dbfc2980dfdd84fc87335040159bba51e6d34035ed960b`
 
 An older build, `abc8a2f8…`, was also reviewed by ChatGPT, together with its topics.
 
-## Run by Claude
+## Automated tests (Claude)
 
 Run on the final file, in Google Chrome on Linux.
 
@@ -52,7 +56,7 @@ On RC13.2.1-P, with invented texts. The code behind these functions is the same 
 
 What ChatGPT answers to these requests has not been evaluated.
 
-## Run by ChatGPT
+## Independent review (ChatGPT)
 
 An independent review, with its own tools and without a browser. ChatGPT reported these results and the author passed them on. Claude did not repeat them, and ChatGPT did not run Claude's automated checks: it had no automated browser available. The two sets are separate and should not be added together.
 
@@ -64,7 +68,7 @@ An independent review, with its own tools and without a browser. ChatGPT reporte
 | RC13.2.1-P | Same checksum in all packages, and the ZIP files open without errors. Later, a reading of the code of *Guide* and *Analyser* |
 | RC13.2.2-P | Checksum, JavaScript syntax and links between documents. The topics and accent exercises are identical to RC13.2.1-P. 26 of 26 of its own checks on isolated code, with simulated surroundings: time used, recovery of texts, topics and clock, and protection of a pending draft |
 
-## Checked by the author
+## Manual tests (Nicole Venegas)
 
 By hand, in Chrome, on versions earlier than the final one.
 

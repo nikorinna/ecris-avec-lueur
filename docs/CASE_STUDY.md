@@ -2,40 +2,42 @@
 
 **How can a learning difficulty become a practice that an adult can sustain, review and improve?**
 
-Écris avec Lueur is my answer for one situation: learning to write in French, and preparing for the written part of the TCF Canada, alongside a full-time job.
+Écris avec Lueur is my answer for one situation: learning to write in French, as an adult, and preparing for the written part of the TCF Canada.
+
+| | |
+|---|---|
+| **My role** | Concept, product and learning design, creative direction, manual testing, project management and final decisions |
+| **How it was built** | AI-assisted development, with shared work described in [who did what](DEVELOPMENT_PROCESS.md#who-did-what) |
+| **Result** | A free app in a single file, with 120 original topics |
+| **Status** | First public edition, December 2026 |
 
 ## Where my questions come from
 
-My background is in education. I taught History to children, teenagers and adults, including people who were finishing school while they worked, and later I moved into school guidance. That work left me with a habit: before looking for an answer, I try to understand what is getting in the way.
+I taught History to children, teenagers and adults, and later moved into school guidance. That work left me with a habit: before looking for an answer, I try to understand what is getting in the way.
 
-I know the other side of the desk as well. I had studied English for years before moving to Canada, and preparing for college gave me a new reason to refine it for academic use. Studying in English, and later learning French, gave me another perspective on what adult learners deal with.
-
-Today I work in marketing and communications, where the question is similar: how do people understand something, and what helps them use it?
+Studying in English, and later learning French, gave me the other side of the desk. Today I work in marketing and communications, where the question is similar: what helps people understand something, and use it?
 
 So when I found something difficult in French, I asked what I would have asked about a student. What do I need first? How do I practise this regularly? What do I do with a correction? What keeps going wrong, and why?
 
 ## A specific difficulty
 
-I had good teachers, and they taught me a great deal. Not all of them specialised in the TCF, so I still had to work out how the tasks were set, what kind of answer was expected and how to divide my time. There were books, exercises and digital tools. What I struggled to find was a way to practise that brought together what I needed.
+Time was the hardest part. The written test has three tasks and lasts 60 minutes. [1] The first times I sat it, I spent too long writing and correcting tasks 1 and 2, and I reached the third with about 15 minutes. Knowing the rule was not enough. I needed to write with some fluency, and find my mistakes, while the clock was running.
 
-Time was the hardest part. The written test has three tasks and lasts 60 minutes. [1] The first two times I sat it, I spent too long writing and correcting tasks 1 and 2, and I reached the third with about 15 minutes. My own plan was to have around 25. That was my personal strategy, not an official recommendation.
+There was a second difficulty. I had good teachers and useful corrections, but the corrections were scattered across different chats. I couldn't easily see what I had got wrong a month earlier, or whether I was still doing it.
 
-Knowing the rule was not enough. I needed to write with some fluency, and find my mistakes, while the clock was running.
-
-There was a second difficulty. I was already asking for corrections in different chats. The explanations were useful, but they were scattered. I couldn't easily see what I had got wrong a month earlier, or whether I was still doing it. Having many corrections did not solve that by itself.
+There were books, exercises and digital tools. What I struggled to find was a way to practise that brought together what I needed.
 
 ## The method before the tool
 
 Before there was an app, there was a routine.
 
-- I organised my lessons around my workday and practised early or at the end of the day, often with a small lamp on.
-- I aimed for one or two exercises a day, about five days a week. When I couldn't, I picked it up again when I could.
+- I aimed for one or two exercises a day, about five days a week, often with a small lamp on. When I couldn't, I picked it up again when I could.
 - I kept some sessions for full timed practice, without stopping to look things up.
 - I asked ChatGPT for feedback and compared it with what my teachers told me.
 - I looked for mistakes that repeated, asked for exercises about them and wrote again to see whether they came back.
-- From time to time I asked for a report over a longer period. The charts went up and down. Seeing them over months told me more than any single score.
+- From time to time I asked for a report over a longer period. Seeing the charts over months told me more than any single score.
 
-I built a tool to support that routine and called it FrenchType. What I learned in class fed it, and what I found difficult while using it changed it. Over several months it became Écris avec Lueur.
+I built a tool to support that routine. What I learned in class fed it, and what I found difficult while using it changed it.
 
 ## From need to decision
 
@@ -48,34 +50,35 @@ I built a tool to support that routine and called it FrenchType. What I learned 
 | To see what keeps going wrong | Look at many texts together | *Guide* and *Analyser* prepare the request | The analysis happens outside the app |
 | To see change without trusting one score | Compare by task, over time | Progress charts | The scores are estimates |
 
-### Looking for patterns
-
-*Guide* and *Analyser* are the part closest to what I used to do by hand. The app gathers all my saved texts and corrections and prepares a request. I read it and decide whether to share it with ChatGPT.
-
-*Analyser* asks for a short overview. *Guide* asks for a full study guide, with a map of recurring mistakes, corrected sentences from my own texts, exercises and a plan. The request also asks ChatGPT to say when the data is not enough and not to invent progress. The app prepares the question. It does not guarantee the answer.
+*Guide* and *Analyser* are the part closest to what I used to do by hand. The app gathers all the saved texts and corrections and prepares a request, which the learner reads before deciding to share it. *Analyser* asks for a short overview. *Guide* asks for a full study guide, with a map of recurring mistakes, exercises and a plan. The request also asks ChatGPT to say when the data is not enough. The app prepares the question. It does not guarantee the answer.
 
 ## More is not always better
 
-I always wanted to add one more thing. Before sharing the app, I asked for an audit, and every section was tried the way a student would use it.
+I always wanted to add one more thing. The harder and more useful work was deciding what to remove.
 
 | What happened | What changed |
 |---|---|
 | One tool gave top marks to a sentence of random connectors with a banana in it, and none to a correct sentence. | It was removed, along with others that praised texts that made no sense. |
 | Copying a request to ChatGPT and bringing the answer back was confusing. | One card with three numbered steps. |
-| Pasting the whole conversation gave an error. | The app keeps only the correction. |
 | The app was connected directly to an AI service. | The connection was removed. You see what you share, and you choose. |
 
 A learner can't always tell when feedback is wrong. That was the reason behind most of what we took out.
 
-## Working together
+## What testing by hand taught me
 
-I created the app in collaboration with Claude and ChatGPT. The concept, the learning design, the identity and the story grew out of many conversations. I brought the problem, the teaching perspective and months of real use. I tested each stage and made the final decisions. Claude wrote the code and the automated tests. ChatGPT produced the illustrations we developed together, gave me feedback on my French, and reviewed the app independently.
+Near the end, 355 automated checks had passed, and then I opened the app on my tablet. The title above a correction was wrong, and the import screen didn't say whose data it was talking about. No test had been written for either. Both were fixed.
 
-Near the end, 355 automated checks passed, and then I opened the app on my tablet. The title above a correction was wrong, and the import screen didn't say whose data it was talking about. No test had been written for either. Both were fixed.
+Later we found something more important: a full session that was interrupted could not be reopened properly. Coming back to your work is one of the reasons the app exists, so the version was reopened to fix it.
 
-Later, while checking a claim in these documents, we found something more important. A full session that was interrupted could not be reopened properly: the app offered to resume it, but showed the start screen instead of the text. Coming back to your work is one of the reasons the app exists, so the version was reopened to fix it.
+I take that lesson to every project. A tool is ready when someone can use it as they would in real life, not when the list of checks is green.
 
-More detail is in [Development process](DEVELOPMENT_PROCESS.md), [Technology](TECHNOLOGY.md) and [Learning design](PEDAGOGY.md).
+## Meet Lueur
+
+*Lueur* is French for a soft light. She is an imaginary moth with a lantern, and she gives the app its tone: calm company, not a judge.
+
+One summer afternoon, I found a small moth on my balcony. She was very weak. With a few small sticks I moved her to a flowerpot, where the sides could shelter her, and left her there in the open air. Then, one morning, she was gone. I never found out whether she had got her strength back and flown away, or whether the wind had carried her somewhere else.
+
+Later, when I saw Lueur's design, I remembered that little visitor. The link between the moth, my small study lamp and the character came to me only after Lueur had been created.
 
 ## The wider context
 
@@ -89,9 +92,11 @@ These figures describe different groups of people. They don't measure how many l
 
 ## Where it stands
 
-RC13.2.2-P, the public edition, has 120 original topics and passes the automated checks described in [Testing](TESTING.md). I tested earlier versions by hand in Chrome, on a computer and an Android tablet. The final version adds the fixes that came out of those tests, checked automatically. Other browsers and devices have not been tested, and the [known limits](TESTING.md#known-limits) are written down.
+The public edition passes the automated checks described in [Testing](TESTING.md). I tested earlier versions by hand in Chrome, on a computer and an Android tablet. Other browsers and devices have not been tested, and the [known limits](TESTING.md#known-limits) are written down.
 
 During those months my writing went from B1 to B2. I was also taking classes and practising constantly, so I can't separate what the app contributed. It has been used by one learner: me. There is no evidence yet about results with others.
+
+More detail is in [Learning design](PEDAGOGY.md), [Development process](DEVELOPMENT_PROCESS.md) and [Technology](TECHNOLOGY.md).
 
 ## References
 
