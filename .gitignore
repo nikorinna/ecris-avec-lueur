@@ -1,0 +1,13 @@
+# Personal study data must never be committed
+*.json
+*.bak
+*backup*
+*sauvegarde*
+*Rapport*
+*respaldo*
+# Only the app itself is included, no other pages or tables
+*.html
+*.csv
+.DS_Store
+
+!Ecris_avec_Lueur.html
